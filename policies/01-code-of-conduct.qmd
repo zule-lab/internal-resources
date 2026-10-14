@@ -1,63 +1,132 @@
+---
+editor: 
+  markdown: 
+    wrap: sentence
+---
+
 # Lab Code of Conduct and Policies
 
-*Code of conduct [adapted](https://github.com/BahlaiLab/Policies/blob/master/Code_of_conduct.md) from our colleague [Dr. Christie Bahlai](https://bahlailab.org/), Kent State University*
+**Lab training philosophy:** Carly’s training philosophy is rooted in the [Kindness in Science movement](https://www.kindnessinscience.org/), and the feminist reflexive approach of [“care-full” research](https://academic.oup.com/isp/advance-article-abstract/doi/10.1093/isp/ekae005/7643948), which **emphasize that a scientific community built on reciprocity, respect, and promoting the wellbeing of those we interact with ultimately leads to happier scientists and better scientific outcomes**.
+It is around these values that all lab members continue to co-create the culture of the Ziter Urban Landscape Ecology lab (ZULE).
+Through this kind and care-full approach to training I aim for HQP to leave ZULE appropriately confident in their skills as scientists and mentors, with a deep respect for the people and communities on which our science depends, and with a robust network of colleagues across multiple sectors and career stages.
 
-Science is hard, and the work of making sure science isn't harder than it needs to be is on all of us. We create our culture, and in the Ziter lab, our culture is inclusive.
+## Lab Code of conduct 
 
-We value the participation of every member of our community and want to ensure that every lab member and collaborator has a positive, educational experience unhindered by unnecessary challenges caused by non-inclusive behaviour. Accordingly, everyone who participates in any Ziter Lab project is expected to show respect and courtesy to other community members at all times, and recognize that you are an ambassador for our lab and institution when interacting with collaborators, community partners, or other stakeholders/rightsholders.
+*(adapted from our colleague [Dr. Christie Bahlai](https://github.com/BahlaiLab/Policies/blob/master/Code_of_conduct.md), Kent State University)*
 
-[Carly Ziter](carlyziter.com), as head of the Ziter Lab, and all lab members, are dedicated to *a harassment and discrimination-free experience for everyone*. Discrimination or harassment based on racial or ethnic background, citizenship status, religion (or lack thereof), political affiliation, gender identity/expression, sexual orientation, dis/ability status, appearance or body size will not be tolerated. We do not tolerate harassment or discrimination by (and/or of) members of our community in any form.
+Science is hard, and the work of making sure science isn't harder than it needs to be is on all of us.
+We create our culture, and in the Ziter lab, our culture is inclusive.
 
-To make clear what is expected, we ask all members of the community to conform to the following Code of Conduct. - All lab communication - online and in person - should be appropriate for a professional audience including people of many different backgrounds. Sexual or discriminatory language and imagery is not appropriate at any time. - Be kind to others. Do not insult or put down other contributors. - Behave professionally. Remember that harassment and sexist, racist, or exclusionary jokes are not appropriate. - Please make an effort to make an inclusive environment for everyone. Give everyone a chance to talk and an opportunity to contribute. - Watch out for [microaggressions](https://en.wikipedia.org/wiki/Microaggression). *Be aware that your actions can be hurtful to others or contribute to a negative environment even if you had no intent of harm*. Listen. Offer a genuine apology. Commit to learning and doing better.
+We value the participation of every member of our community and want to ensure that every lab member and collaborator has a positive, educational experience unhindered by unnecessary challenges caused by non-inclusive behaviour.
+Accordingly, everyone who participates in any Ziter Lab project is expected to show respect and courtesy to other community members at all times, and recognize that you are an ambassador for our lab and institution when interacting with collaborators, community partners, or other stakeholders/rightsholders.
 
-Unacceptable behaviour includes:
+Carly Ziter, as head of the Ziter Lab, and all lab members, are dedicated to a ***harassment and discrimination-free experience for everyone***.
+Discrimination or harassment based on racial or ethnic background, citizenship status, religion (or lack thereof), political affiliation, gender identity/expression, sexual orientation, dis/ability status, appearance or body size will not be tolerated.
+**We do not tolerate harassment or discrimination by (and/or of) members of our community in any form**.
 
--   offensive verbal comments related to gender, sexual orientation, disability, physical appearance, body size, race, religion (or lack thereof)
+To make clear what is expected, we ask all members of the community to conform to the following Code of Conduct.
 
--   sexual images in public spaces
+-   All lab communication - online and in person - should be appropriate for a professional audience including people of many different backgrounds.
+    Sexual or discriminatory language and imagery is not appropriate at any time.
 
--   deliberate intimidation
+-   Be kind to others.
+    Do not insult or put down other contributors.
 
--   stalking
+-   Behave professionally.
+    Remember that harassment and sexist, racist, or exclusionary jokes are not appropriate.
 
--   following
+-   Please make an effort to make an inclusive environment for everyone.
+    Give everyone a chance to talk and an opportunity to contribute.
 
--   harassing photography or recording
+-   Watch out for [microaggressions](https://en.wikipedia.org/wiki/Microaggression).
+    ***Be aware that your actions can be hurtful to others or contribute to a negative environment even if you had no intent of harm***.
+    Listen.
+    Offer a genuine apology.
+    Commit to learning and doing better.
 
--   sustained disruption of discussions
+Unacceptable behaviour includes offensive verbal comments related to gender, sexual orientation, disability, physical appearance, body size, race, religion (or lack thereof), sexual images in public spaces, deliberate intimidation, stalking, following, harassing photography or recording, sustained disruption of discussions, inappropriate physical contact, and unwelcome sexual attention.
 
--   inappropriate physical contact
-
--   and unwelcome sexual attention.
-
-*Participants asked to stop any harassing or discriminatory behaviour are expected to comply immediately.*
+***Participants asked to stop any harassing or discriminatory behaviour are expected to comply immediately.***
 
 Members of the community who violate these rules - no matter how much they have contributed to the Ziter lab, or how specialised their skill set - will be approached by Carly Ziter.
 
-To report an issue please contact [Carly Ziter](https://www.carlyziter.com/contact-us.html). All communication will be treated as confidential.
+**To report an issue** please contact Carly Ziter.
+All communication will be treated as confidential.
+
+To report an issue *about Carly*, or that you are not comfortable talking to Carly about, you can contact the Graduate Program Director (Currently Dylan Fraser: gpd.biology\@concordia.ca), the Biology Department Chair (currently Michael Sacher: biology.chair\@concordia.ca), or the [Office of Rights and Responsibilities](https://www.concordia.ca/conduct/behavioural-integrity/rights-responsibilities.html)
 
 ## Additional Lab Policies 
 
-### Flexible working hours 
+*Note that these policies are specific to the ZULE lab. For co-advised students there may be different/additional expectations. Please discuss this directly with your co-advisors (open communication is the key to a successful co-advising relationship!)*
 
-For post-graduate members of the lab (***grad students and PDFs***), the specific hours that you choose to work are up to you. Some people find they work best on certain tasks early in the morning, or late at night. Some members prefer to work part time from a coffee shop or home. This flexibility is a major perk of academia, and it is the policy of the Ziter Lab that every member is already self-motivated and doesn't necessarily need to work a traditional 9 to 5 day from the lab in order to meet their goals. *However, ideally, all lab members will have at least a few hours most days to overlap with Carly and/or other lab members in order to stay in touch on any challenges or successes, and contribute to the intellectual and social culture of the lab.*
+### **Work hours and location** 
 
-***Undergraduate research assistants*** should check in with Carly as well as their direct graduate or postdoc advisor about work hours (see the undergrad orientation document in Google Drive). Some project positions will require specific hours, while others are more flexible. Undergraduates in the lab are encouraged to attend lab meetings and participate in the broader activities of the lab.
+***Flexible working hours:*** For post-graduate members of the lab (grad students and PDFs), the specific hours that you choose to work are up to you.
+Some people find that they work best on certain tasks early in the morning, or late at night.
+Some members prefer to work part time from a coffee shop or home.
+This flexibility is a major perk of academia, and it is the policy of the Ziter Lab that every member is already self-motivated and doesn't necessarily need to work a traditional 9 to 5 day from the lab in order to meet their goals.
+*However, outside of exceptional circumstances, all lab members should have at least a few hours on a few days per week to overlap with Carly and/or other lab members in order to stay in touch on any challenges or successes, and contribute to the intellectual and social culture of the lab.* If you anticipate working particularly unusual hours (regularly, or during a specific period), please touch base with Carly so that we’re on the same page.
 
-***All lab members*** are expected to participate in scheduled lab meetings when possible. If you anticipate working particularly unusual hours (regularly, or during a specific period), please touch base with Carly so that we’re on the same page.
+***Remote work:*** There may be periods of your degree that you would like to, or need to, work remotely.
+For example, to accommodate family responsibilities, or while on an academic exchange or internship.
+Periods of remote work are typically not an issue, but should be discussed with Carly in advance, particularly in terms of how you will stay in contact, and your capacity for participating in lab events (lab meetings, etc.) remotely.
+Prolonged periods of remote work (e.g. finishing a degree from another location), this should be discussed with Carly on a case by case basis.
 
-Along these lines, we are each welcome to send work-related emails over the weekend or late at night, but no lab members are required to reply to them outside of their typical work hours (even if the email is from Carly – who tends to send late night emails!)
+***Undergraduate research assistants*** should check in with Carly as well as their direct graduate or postdoc advisor about work hours and location (see the undergrad orientation document).
+Some project positions will require specific hours, while others are more flexible.
+
+### **Culture of participation** 
+
+In the Ziter lab, we emphasize a culture of “choosing to participate”, which means showing up for one another, and supporting your labmates and departmental peers through major milestones.
+
+***All lab members*** are expected to participate in scheduled lab meetings when possible.
+Exceptions: lab meetings may conflict with undergraduate class schedules in some semesters, in which case you should prioritize your courses.
+Co-advised lab members may also decide to split their lab meeting time between labs, but are expected to participate in lab meetings *at least once per month*.
+
+***All graduate students/PDFs*** are expected to participate in departmental seminars (i.e., visiting ecology speakers), and Monday student seminars.
+Lab members are also expected to attend major milestones of labmates unless they have a scheduling conflict (e.g., qualifying exams and defences).
+
+### Electronic communication (email and Zulip)
+
+Much of our communication in the lab occurs electronically.
+We are each welcome to send work-related emails during our *personal work hours* (which may include weekends, holidays, or evenings).
+However, no lab members are required to reply to messages outside of their work hours (even if the email is from Carly).
 
 ### Vacation 
 
-***Scheduled time off and vacations are important for personal health, well-being, and workplace productivity.*** Note that Concordia does not yet have an official policy on vacation leave for graduate students. As such, please consider this McGill policy for graduate student vacation as a rough guide if you are unsure what is appropriate, or, talk to Carly:
+***Scheduled time off and vacations are important for personal health, well-being, and workplace productivity.*** Note that Concordia does not yet have an official policy on vacation leave for graduate students.
+As such, please consider this McGill policy for graduate student vacation as a rough guide if you are unsure what is appropriate, or, talk to Carly:
 
 > “Graduate students and postdocs should normally be entitled to vacation leave equivalent to university holidays and an additional total of fifteen (15) working days in the year.”
 >
-> Short vacations (e.g. a few days) do not need to be cleared with Carly in advance, although I do appreciate knowing when you are away.
+> University holidays can be found here: https://www.concordia.ca/hr/dept/payroll/university-holidays-closures.html
 >
-> For vacations of a longer period (e.g. a week or more), the timing should ideally be discussed with Carly in advance so that we can ensure that your absence doesn’t compromise planned research, lab, or classroom activities, and we can find someone to step in and cover your responsibilities if necessary.
+> If you prefer to work on a holiday, you may take an additional day off in lieu of that time (e.g., some students may prefer to use the quiet week after Christmas as a chance to catch up on research, but take additional time off at the end of a busy field season).
 
-*Carly’s personal and professional travel will be written on the lab whiteboard so all lab members can reference when she is out of town.* If you are comfortable, I encourage you to do the same. This allows your lab-mates to know when you are likely to be unavailable for collaboration or support, and is useful for planning lab activities.
+For Postdocs, the official policy is similar to the above: “*The general practice for vacation allowance for PDFs is five working days per trimester. This allowance would normally be prorated for the actual number of days worked/trained as a PDF.*”
+
+Short vacations (e.g. a few days) do not need to be cleared with Carly in advance, although I do appreciate knowing when you are away.
+For vacations of a longer period (e.g. a week or more), the timing should be discussed with Carly in advance so that we can ensure that your absence doesn’t compromise planned research, lab, or classroom activities, and we can find someone to step in and cover your responsibilities if necessary.
+Note: you do not need to formally log your vacation anywhere (and I don’t track it), *unless* you are a CARE employee.
+
+*Carly’s personal and professional travel will be written on the lab whiteboard and/or shared over Zulip so all lab members can reference when she is out of town.* If you are comfortable, I encourage you to do the same.
+This allows your lab-mates to know when you are likely to be unavailable for collaboration or support, and is useful for planning lab activities.
 
 ***Undergraduate students*** should discuss vacations with Carly directly.
+
+### Sick days
+
+If you are feeling sick, or are injured, please take a sick day(s).
+You can always make up the work later, and your wellbeing (and the wellbeing of your labmates!) is a priority.
+Please do not try and push through and work while you are sick - you will most likely prolong your illness, and your work is unlikely to be high quality.
+If you are feeling well enough that you want to work, but you are worried about being contagious, please work remotely.
+*Do not* come to work and risk infecting your lab mates.
+Sick days include mental health days - which we all need from time to time.
+
+If you anticipate needing extended time off due to illness, please let Carly or someone in the lab know that you're unwell so that we don't worry about you, and can make sure that someone else steps in to cover any important tasks if needed.
+
+Similarly, if you have a personal issue, a family emergency, or a similar issue, please take the time you need to deal with it (and let Carly or a labmate know that you need some time away from work).
+
+You can access Concordia health services (physical and mental) here: https://www.concordia.ca/health.html
+
+**We also have an “orientation” document for graduate students/PDFs, here, which covers more of the day-to-day running of the lab, and the programs and resources that we use regularly**

@@ -22,8 +22,10 @@ website:
         contents:
           - href: policies/01-code-of-conduct.qmd
             text: Lab Code of Conduct
-          - href: policies/02-individual-mentoring-plan.qmd
-            text: Individual Mentoring Plan
+          - href: policies/02-grad-orientation.qmd
+            text: Orientation for Grads/PDFs
+          - href: policies/03-undergrad-orientation.qmd
+            text: Orientation for Undergrads/Technicians
           - href: policies/04-summer-undergrad-orientation.qmd
             text: Summer Undergraduate Student Orientation
           - href: policies/05-international-student-orientation.qmd
@@ -49,8 +51,12 @@ website:
       - section: Templates
         href:
         contents:
+           - text: Lab Individual Mentoring Plan (docx)
+             href: policies/mentoring-plan.docx
            - text: MSc Proposal Outline (pdf)
              href: policies/msc-proposal-outline.pdf
+           - text: Metadata example (txt)
+             href: policies/metadata.txt
 
 
 

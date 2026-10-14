@@ -136,7 +136,7 @@ All raw data files associated with your project should have accompanying metadat
 
 -   [Metadata and describing data](https://data.research.cornell.edu/data-management/storing-and-managing/metadata/)
 
-For this lab, the minimum level of metadata that should be included is a text file found with your raw data that specifies the file name, general description of file, and a description of every column with units (example HERE).
+For this lab, the minimum level of metadata that should be included is a text file found with your raw data that specifies the file name, general description of file, and a description of every column with units (example [here](https://zule-lab.github.io/internal-resources/policies/metadata.txt)).
 
 For example, if your `raw-data/` folder looked something like:
 
@@ -191,7 +191,7 @@ See more on file naming conventions [here](https://datamanagement.hms.harvard.ed
 
 This is the part where you archive your data, code, and metadata. This must be done before graduation/your exit from the lab. It is better to do it early and have to update it then to wait too long and forget to do it/have to come back to the lab to do it after you've moved on.
 
-### 1. Archiving on the lab computer 
+### 1. Archiving on the lab computer
 
 biol-e6f40c (also known as Lab Computer 2), the lab computer next to the oven, stores all the lab alumni data on the D: drive (which is regularly backed up).
 
@@ -205,7 +205,7 @@ In your designated folder(s), upload your data, metadata, and code with a README
 
 NOTE: If you have all of this in your project on GitHub, you can download a copy of your repo and put it directly in here.
 
-### 2. Archiving publicly 
+### 2. Archiving publicly
 
 There are many websites that exist where you can publicly store your data (e.g., Zenodo, figshare, dryad, Movebank). Some are field specific (e.g., Movebank) while others are more general storage repositories.
 
