@@ -1,5 +1,14 @@
 [
   {
+    "listing": "/spatial-resources/00-spatial-resources.html",
+    "items": [
+      "/spatial-resources/02-quebec-data.html",
+      "/spatial-resources/04-other.html",
+      "/spatial-resources/03-canada-data.html",
+      "/spatial-resources/01-montreal-data.html"
+    ]
+  },
+  {
     "listing": "/other-resources/00-other-resources.html",
     "items": [
       "/other-resources/02-mtl-ecoorganizations.html",
@@ -14,15 +23,6 @@
       "/policies/06-data-management.html",
       "/policies/02-individual-mentoring-plan.html",
       "/policies/04-summer-undergrad-orientation.html"
-    ]
-  },
-  {
-    "listing": "/spatial-resources/00-spatial-resources.html",
-    "items": [
-      "/spatial-resources/01-montreal-data.html",
-      "/spatial-resources/02-quebec-data.html",
-      "/spatial-resources/04-other.html",
-      "/spatial-resources/03-canada-data.html"
     ]
   }
 ]

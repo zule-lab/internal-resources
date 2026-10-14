@@ -11,11 +11,15 @@ Data comes in all shapes and sizes in this lab. This policy applies to you no ma
 
 ### 1. Data sheets
 
-Regardless of whether you are using a tablet or paper, thinking about how you set up your data sheets so that data is clear and easy to input is important. There are examples of past data sheets in the Templates section (LINK).
+Regardless of whether you are using a tablet or paper, thinking about how you set up your data sheets so that data is clear and easy to input is important. There are examples of past data sheets in the Templates section (LINK). The Carpentries also has [good tips](https://datacarpentry.github.io/spreadsheet-ecology-lesson/aio.html) for what makes a good datasheet/spreadsheet.
 
 If using a tablet, make sure that there is a plan to back up the data to the cloud during data input in case the tablet is damaged or runs out of battery. Always bring a few paper datasheets in case of technological issues.
 
-If putting out passive sensors and don't need datasheets, make sure that there is a recording of the sensor IDs and locations. This can be done by hand, with a GPS, or with another software such as Google My Maps.
+If using paper datasheets, make sure that you take a photo of all datasheets at the end of each day in case they are lost or ruined due to weather, etc.
+
+If putting out passive sensors, you most likely only need a simple data sheet that includes sensor ID, location, and setup notes (example HERE). Location recording can be done by hand, with a GPS, or with another software such as Google My Maps.
+
+NOTE: if using Google My Maps, use the lab's gmail account to set it up to ensure that students and team members can access the data when you are not available/after you have graduated. Details for the gmail login can be found on Zulip.
 
 ### 2. Project repository
 
@@ -60,15 +64,17 @@ Within this folder, it should be easily identifiable which order scripts are use
 
 Finally, the README.md file can act as a type of metadata - LINK or project overview : it facilitates people using your data, script, etc. There are some basic requirements from a README in order to make your work usable. We need to know:
 
-- how the data is structured what it describes
+-   how the data is structured what it describes
 
-- how to read it (e.g. column headings and units)
+-   how to read it (e.g. column headings and units)
 
-- methodological information such as instrument settings and calibrations, reagents used, or survey questions
+-   methodological information such as instrument settings and calibrations, reagents used, or survey questions
 
-- exactly what they are allowed to do with the data through rights metadata such as licensing
+-   exactly what they are allowed to do with the data through rights metadata such as licensing
 
-- how to acknowledge the original creators by citing the data
+-   how to acknowledge the original creators by citing the data
+
+Software Carpentry and Efficient R Programming both have excellent intros to project management ([here](https://swcarpentry.github.io/r-novice-gapminder/index.html) and [here](https://csgillespie.github.io/efficientR/set-up.html#project-management)).
 
 **NOTE:** there is a second way that some people in the lab set up their repositories - the [{targets}](https://books.ropensci.org/targets/) package for setting up analysis as a pipeline. This approach will change the setup and how you interact with the code slightly. For more details, see [this workshop](https://robitalec.github.io/reproducible-workflows-workshop/) developed by lab member Bella and their colleague, [Alec Robitaille](https://robitalec.ca/).
 
@@ -82,13 +88,23 @@ From [missing semester](https://missing.csail.mit.edu/2020/version-control/):
 
 > Why is version control useful? Even when you’re working by yourself, it can let you look at old snapshots of a project, keep a log of why certain changes were made, work on parallel branches of development, and much more. When working with others, it’s an invaluable tool for seeing what other people have changed, as well as resolving conflicts in concurrent development.
 
-Each student project in the ZULE lab goes on the [lab GitHub](https://github.com/zule-lab/). Setting your repository(ies) up before you are done data collection/have started coding, allows for a smooth transition. Many people in the lab have experience setting up GitHub repositories and using git, so if you are wondering how to do this, reach out to your labmates. There are also many online resources, many of which are linked in [References].
+Each student project in the ZULE lab goes on the [lab GitHub](https://github.com/zule-lab/). Setting your repository(ies) up before you are done data collection/have started coding, allows for a smooth transition. Many people in the lab have experience setting up GitHub repositories and using git, so if you are wondering how to do this, reach out to your labmates. There are also many online resources, including:
+
+-   [ZULE's Data and GitHub Crash Course](https://zule-lab.github.io/data-github-workshop/)
+
+-   [Version Control with Git and GitHub](https://biostats-r.github.io/biostats/github/)
+
+-   [happygitwithr](https://happygitwithr.com/)
+
+-   [Val Lucet's Git Workshop](https://vlucet.github.io/git-and-github-with-r-workshop/)
 
 Some things to consider when using git:
 
-- large files: GitHub repositories cannot store individual files \> 100 MB or repositories \> 10 GB. If you have large file(s), add them to your .gitignore document (see more [here](https://git-scm.com/docs/gitignore))
+-   large files: GitHub repositories cannot store individual files \> 100 MB or repositories \> 10 GB. If you have large file(s), add them to your .gitignore document (see more [here](https://git-scm.com/docs/gitignore))
 
-- private vs public: in this lab, we generally publish our repositories as public as part of our commitment to open science. However, some data (and associated code) should NOT be publicly visible (e.g., interview data). Make sure to take all appropriate privacy precautions when working with git
+-   private vs public: in this lab, we generally publish our repositories as public as part of our commitment to open science. However, some data (and associated code) should NOT be publicly visible (e.g., interview data, spatial data in private yards, sensitive species). Make sure to take all appropriate privacy precautions when working with git
+
+-   if you have multiple supervisors and/or collaborate with folks outside the lab, it is important to have discussions about where and how the data is stored. Not all labs/supervisors have the same approach to data, this should be a discussion among your supervisory team
 
 ## Post-data collection
 
@@ -96,25 +112,31 @@ Some things to consider when using git:
 
 Immediately upon data collection, you should be backing up your raw data files. Your raw data should be stored on your computer, a lab computer (with a working external hard drive), and a cloud system. If you are collecting your data over months or years, your back up system should be established as soon as you have collected any raw data and added to as data collection continues.
 
-**Personal Computers** Have your raw- ata clearly labelled and in an easily-identifiable folder (see Project Repository section above). Treat the raw- ata files as *read-only* and make copies of them before ever editing.
+**Personal Computers** Have your raw-data clearly labelled and in an easily-identifiable folder (see Project Repository section above). Treat the raw-data files as *read-only* and make copies of them before ever editing. **Never edit your raw data directly,** raw data must be available to ensure that work is reproducible and to maintain scientific integrity.
 
 **Lab Computers** All lab computers in the ZULE lab have an external hard drive connected to them, that regularly performs backups. Once your raw data is added to a lab computer, ensure that the external hard drive is regularly performing backups and that the backups include the drive where you have stored your data.
 
-biol-e6f40c, the lab computer next to the oven, stores all the lab alumni data on the D: drive (which is regularly backed up). If you would like to store your raw data there before you have completed your project, please go ahead. However, as mentioned above, all lab computers have storage back up, so for active projects, your data can be stored on any of the lab computers.
+biol-e6f40c (also known as Lab Computer 2), the lab computer next to the oven, stores all the lab alumni data on the D: drive (which is regularly backed up). If you would like to store your raw data there before you have completed your project, please go ahead. However, as mentioned above, all lab computers have storage back up, so for active projects, your data can be stored on any of the lab computers.
 
 **Cloud Storage** As Concordia students, you are given 1TB of OneDrive storage associated with your student email. This is a convenient cloud storage solution for most people in the lab.
 
-If you are cosupervised or not a Concordia student for a different reason, you can discuss with Carly temporarily storing your raw data on the lab's Google Drive, until you have formally archived it at the end of your project on Zenodo.
+If you are cosupervised or not a Concordia student for a different reason, you can discuss with Carly temporarily storing your raw data on the lab's Google Drive or purchasing additional cloud storage, until you have formally archived it at the end of your project on Zenodo.
 
 If neither of those storage solutions work for you, there are other free web services such as Dropbox and Proton that may be useful to you.
+
+NOTE: If you are working with acoustic recorder data, or data associated with multi-institution projects, please check the project-specific data management protocols for data storage and workflows
 
 ### 2. Metadata
 
 All raw data files associated with your project should have accompanying metadata. There are many approaches to how to format and prepare metadata. If you are interested in learning more, you can check out these resources:
 
-RESOURCES
+-   [ARDC Metadata Guide](https://zenodo.org/record/6459832)
 
-For this lab, the minimum level of metadata that should be included is a text file found with your raw data that specifies the file name, general description of file, and a description of every column (with units).
+-   [McMaster's README Generator](https://rdm.mcmaster.ca/readme)
+
+-   [Metadata and describing data](https://data.research.cornell.edu/data-management/storing-and-managing/metadata/)
+
+For this lab, the minimum level of metadata that should be included is a text file found with your raw data that specifies the file name, general description of file, and a description of every column with units (example HERE).
 
 For example, if your `raw-data/` folder looked something like:
 
@@ -151,30 +173,42 @@ Your metadata.txt file content would look something like:
 
 Before archiving your data, make sure that **all** data files are accompanied by metadata. This is an extremely important step in making your science transparent and usable by future people. It is also much easier to create metadata as you go, so that you make sure to remember the details of each dataset, which can help a lot when writing your methods section.
 
+### 3. File Naming
+
+To ensure that your file names are interpretable and usable by different software, you should use a consistent strategy for file naming. There is a [worksheet](https://authors.library.caltech.edu/records/mmnpf-cez11) to help you work through what needs to be included in your file name and how to format it.
+
+-   file names should include dates in a consistent format (YYYYMMDD is an easy format to interpret).
+
+-   file names should also include other key pieces of metadata (sampling location, species code, etc.)
+
+    -   if this information is in a code (e.g., BDL = Bois de Liesse), this should be written in your README file
+
+-   spaces should not be used in file names, separate distinct pieces of information by -, \_, or CamelCase
+
+See more on file naming conventions [here](https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions).
+
 ## When the project ends
 
-1.  Archiving on lab computer
+This is the part where you archive your data, code, and metadata. This must be done before graduation/your exit from the lab. It is better to do it early and have to update it then to wait too long and forget to do it/have to come back to the lab to do it after you've moved on.
 
-2.  Archiving publicly
+### 1. Archiving on the lab computer 
 
-## References
+biol-e6f40c (also known as Lab Computer 2), the lab computer next to the oven, stores all the lab alumni data on the D: drive (which is regularly backed up).
 
-[R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/index.html):
+Once a project is complete (and/or you are leaving the lab), make sure that all data, code, and metadata is archived on this computer.
 
-[Efficient R Programming](https://csgillespie.github.io/efficientR/set-up.html#project-management)
+Once logged on to the computer, navigate to the D: drive (This PC -\> DATA (D:) ). From there, navigate to the "Lab-Alumi" folder and create a folder(s) for your project(s).
 
-[ARDC Metadata Guide](https://zenodo.org/record/6459832)
+Folder naming convention is FirstName_LastName_Year. You are welcome to make individual folders for different projects or one large folder with separate projects within.
 
-[ZULE's Data and GitHub Crash Course](https://zule-lab.github.io/data-github-workshop/)
+In your designated folder(s), upload your data, metadata, and code with a README so that it is simple for the next person to interact with it.
 
-[Data Analysis & Visualization in R for Ecologists](https://datacarpentry.org/R-ecology-lesson/index.html)
+NOTE: If you have all of this in your project on GitHub, you can download a copy of your repo and put it directly in here.
 
-[Data Organization in Spreadsheets for Ecologists](https://datacarpentry.org/R-ecology-lesson/index.html)
+### 2. Archiving publicly 
 
-[Version Control with Git and GitHub](https://biostats-r.github.io/biostats/github/)
+There are many websites that exist where you can publicly store your data (e.g., Zenodo, figshare, dryad, Movebank). Some are field specific (e.g., Movebank) while others are more general storage repositories.
 
-[happygitwithr](https://happygitwithr.com/)
+If your project is already on GitHub, the easiest way to archive your data is via Zenodo (instructions [here](https://zenodo.org/records/20428659/files/Zenodo_GitHub_Quick_Guide.pdf)).
 
-[Open Access to Research Data](https://www.uib.no/en/ub/111372/open-access-research-data#metadata-describe-your-data)
-
-[Val Lucet's Git Workshop](https://vlucet.github.io/git-and-github-with-r-workshop/)
+Otherwise, feel free to publicly archive your data wherever makes most sense for you. For more info on how to choose an archive, check out [this resource](https://www4.uib.no/en/university-library/research-and-publishing/research-data-management-and-archiving#metadata-describe-your-data).
