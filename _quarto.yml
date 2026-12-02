@@ -26,12 +26,19 @@ website:
             text: Orientation for Grads/PDFs
           - href: policies/03-undergrad-orientation.qmd
             text: Orientation for Undergrads/Technicians
-          - href: policies/04-summer-undergrad-orientation.qmd
-            text: Summer Undergraduate Student Orientation
           - href: policies/05-international-student-orientation.qmd
             text: Guide for Incoming International Students
           - href: policies/06-data-management.qmd
             text: Data Management & Archiving Policy
+      - section: "Fieldwork"
+        href: fieldwork/00-fieldwork.qmd
+        contents:
+          - href: fieldwork/01-field-safety.qmd
+            text: Field Safety
+          - href: fieldwork/02-temperature-sensors.qmd
+            text: Temperature Sensor Setup
+          - href: fieldwork/03-aru-setup.qmd
+            text: ARU Setup
       - section: "Data Resources"
         href: spatial-resources/00-spatial-resources.qmd
         contents:
