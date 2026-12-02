@@ -1,4 +1,38 @@
 ---
-title: "Untitled"
-editor: visual
+title: "Montréal Data Sources"
+format: html
 ---
+
+## Ville de Montréal: Données ouvertes
+
+Source: https://donnees.montreal.ca/
+
+Datasets:
+
+- Road infrastructure: [https://donnees.montreal.ca/en/dataset/voirie-actif](https://donnees.montreal.ca/en/dataset/voirie-actif?)
+
+- Parks: <https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics>
+
+- Public trees: <https://donnees.montreal.ca/dataset/arbres>
+
+- and many, many more
+
+## Communauté métropolitaine de Montréal
+
+Source: <https://observatoire.cmm.qc.ca/produits/donnees-georeferencees>
+
+- "Indice canopée métropolitain" which is frequently used by our lab and includes vegetation \> 3 m, vegetation \< 3 m, impervious surface \> 3 m, impervious surface \< 3 m
+
+- Forest cover
+
+- Land use
+
+- Orthophotos
+
+## Ville de Montréal: Archives 
+
+Source: <https://archivesdemontreal.ica-atom.org/>
+
+- The archives include thousands of documents and images that concern the history of all aspects of Montreal
+
+- Historical satellite imagery: <https://www.arcgis.com/apps/webappviewer/index.html?id=b4d43eb1a247498c85034ef1d47bd98b&extent=-8242168.1925%2C5684021.3704%2C-8185107.9509%2C5724571.214%2C102100>

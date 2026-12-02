@@ -1,4 +1,28 @@
 ---
-title: "Untitled"
-editor: visual
+title: "Québec Data Sources"
+format: html
 ---
+
+## Québec: Données ouvertes
+
+Source: https://www.donneesquebec.ca/
+
+Consolidates datasets at a provincial level and across various municipalities
+
+Datasets:
+
+- Lidar: <https://www.donneesquebec.ca/recherche/dataset/donnees-lidar-du-quebec>
+- Quebec roads: <https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-du-reseau-routier>
+- and many, many more...
+
+## Institut national de santé publique du Québec: Données ouvertes 
+
+Source: <https://cartes.inspq.qc.ca/geoportail/>
+
+The geoportal allows you to inspect all open geospatial data layers that exist across INSPQ, Données ouvertes, and the Ministère de la sécurité publique .
+
+- Téléchargement de la canopée par RMR allows you to download canopy cover layers for major cities across Québec
+
+- Densité régionale des personnes vulnérables à la chaleur 2024-2025
+
+- etc.

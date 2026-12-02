@@ -50,6 +50,149 @@
     ]
   },
   {
+    "objectID": "spatial-resources/03-canada-data.html",
+    "href": "spatial-resources/03-canada-data.html",
+    "title": "Canada Data Sources",
+    "section": "",
+    "text": "Source: https://www150.statcan.gc.ca/n1/en/type/data?archived=2&latest_redirect=1\n\n2021 census download files: https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E\n2021 census spatial boundary files: https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm?year=21",
+    "crumbs": [
+      "Data Resources",
+      "Canada Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/03-canada-data.html#statistics-canada",
+    "href": "spatial-resources/03-canada-data.html#statistics-canada",
+    "title": "Canada Data Sources",
+    "section": "",
+    "text": "Source: https://www150.statcan.gc.ca/n1/en/type/data?archived=2&latest_redirect=1\n\n2021 census download files: https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E\n2021 census spatial boundary files: https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm?year=21",
+    "crumbs": [
+      "Data Resources",
+      "Canada Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/03-canada-data.html#open-government",
+    "href": "spatial-resources/03-canada-data.html#open-government",
+    "title": "Canada Data Sources",
+    "section": "Open Government",
+    "text": "Open Government\nSource: https://search.open.canada.ca/opendata/\n\nnational road network: https://open.canada.ca/data/en/dataset/3d282116-e556-400c-9306-ca1a3cada77f\netc",
+    "crumbs": [
+      "Data Resources",
+      "Canada Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/03-canada-data.html#microsoft-building-layer",
+    "href": "spatial-resources/03-canada-data.html#microsoft-building-layer",
+    "title": "Canada Data Sources",
+    "section": "Microsoft Building Layer",
+    "text": "Microsoft Building Layer\nA machine learning generated layer of polygons outlining buildings across Canada\n\nCanada source: https://github.com/microsoft/CanadianBuildingFootprints",
+    "crumbs": [
+      "Data Resources",
+      "Canada Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/03-canada-data.html#canada-open-urban-forests-hub",
+    "href": "spatial-resources/03-canada-data.html#canada-open-urban-forests-hub",
+    "title": "Canada Data Sources",
+    "section": "Canada Open Urban Forests Hub",
+    "text": "Canada Open Urban Forests Hub\nA consolidated collection of public tree data across Canada\n\nSource: https://www.openurbanforests.cif-ifc.org/",
+    "crumbs": [
+      "Data Resources",
+      "Canada Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/03-canada-data.html#ecosystem-services-observatory-system-of-canada",
+    "href": "spatial-resources/03-canada-data.html#ecosystem-services-observatory-system-of-canada",
+    "title": "Canada Data Sources",
+    "section": "Ecosystem Services Observatory System of Canada",
+    "text": "Ecosystem Services Observatory System of Canada\nInteractive visualization of ecosystem services across Canada\n\nSource: https://esos-c.curbcut.ca/",
+    "crumbs": [
+      "Data Resources",
+      "Canada Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/02-quebec-data.html",
+    "href": "spatial-resources/02-quebec-data.html",
+    "title": "Québec Data Sources",
+    "section": "",
+    "text": "Source: https://www.donneesquebec.ca/\nConsolidates datasets at a provincial level and across various municipalities\nDatasets:\n\nLidar: https://www.donneesquebec.ca/recherche/dataset/donnees-lidar-du-quebec\nQuebec roads: https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-du-reseau-routier\nand many, many more…",
+    "crumbs": [
+      "Data Resources",
+      "Quebec Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/02-quebec-data.html#québec-données-ouvertes",
+    "href": "spatial-resources/02-quebec-data.html#québec-données-ouvertes",
+    "title": "Québec Data Sources",
+    "section": "",
+    "text": "Source: https://www.donneesquebec.ca/\nConsolidates datasets at a provincial level and across various municipalities\nDatasets:\n\nLidar: https://www.donneesquebec.ca/recherche/dataset/donnees-lidar-du-quebec\nQuebec roads: https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-du-reseau-routier\nand many, many more…",
+    "crumbs": [
+      "Data Resources",
+      "Quebec Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/02-quebec-data.html#institut-national-de-santé-publique-du-québec-données-ouvertes",
+    "href": "spatial-resources/02-quebec-data.html#institut-national-de-santé-publique-du-québec-données-ouvertes",
+    "title": "Québec Data Sources",
+    "section": "Institut national de santé publique du Québec: Données ouvertes",
+    "text": "Institut national de santé publique du Québec: Données ouvertes\nSource: https://cartes.inspq.qc.ca/geoportail/\nThe geoportal allows you to inspect all open geospatial data layers that exist across INSPQ, Données ouvertes, and the Ministère de la sécurité publique .\n\nTéléchargement de la canopée par RMR allows you to download canopy cover layers for major cities across Québec\nDensité régionale des personnes vulnérables à la chaleur 2024-2025\netc.",
+    "crumbs": [
+      "Data Resources",
+      "Quebec Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/01-montreal-data.html",
+    "href": "spatial-resources/01-montreal-data.html",
+    "title": "Montréal Data Sources",
+    "section": "",
+    "text": "Source: https://donnees.montreal.ca/\nDatasets:\n\nRoad infrastructure: https://donnees.montreal.ca/en/dataset/voirie-actif\nParks: https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics\nPublic trees: https://donnees.montreal.ca/dataset/arbres\nand many, many more",
+    "crumbs": [
+      "Data Resources",
+      "Montreal Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/01-montreal-data.html#ville-de-montréal-données-ouvertes",
+    "href": "spatial-resources/01-montreal-data.html#ville-de-montréal-données-ouvertes",
+    "title": "Montréal Data Sources",
+    "section": "",
+    "text": "Source: https://donnees.montreal.ca/\nDatasets:\n\nRoad infrastructure: https://donnees.montreal.ca/en/dataset/voirie-actif\nParks: https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics\nPublic trees: https://donnees.montreal.ca/dataset/arbres\nand many, many more",
+    "crumbs": [
+      "Data Resources",
+      "Montreal Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/01-montreal-data.html#communauté-métropolitaine-de-montréal",
+    "href": "spatial-resources/01-montreal-data.html#communauté-métropolitaine-de-montréal",
+    "title": "Montréal Data Sources",
+    "section": "Communauté métropolitaine de Montréal",
+    "text": "Communauté métropolitaine de Montréal\nSource: https://observatoire.cmm.qc.ca/produits/donnees-georeferencees\n\n“Indice canopée métropolitain” which is frequently used by our lab and includes vegetation &gt; 3 m, vegetation &lt; 3 m, impervious surface &gt; 3 m, impervious surface &lt; 3 m\nForest cover\nLand use\nOrthophotos",
+    "crumbs": [
+      "Data Resources",
+      "Montreal Data"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/01-montreal-data.html#ville-de-montréal-archives",
+    "href": "spatial-resources/01-montreal-data.html#ville-de-montréal-archives",
+    "title": "Montréal Data Sources",
+    "section": "Ville de Montréal: Archives",
+    "text": "Ville de Montréal: Archives\nSource: https://archivesdemontreal.ica-atom.org/\n\nThe archives include thousands of documents and images that concern the history of all aspects of Montreal\nHistorical satellite imagery: https://www.arcgis.com/apps/webappviewer/index.html?id=b4d43eb1a247498c85034ef1d47bd98b&extent=-8242168.1925%2C5684021.3704%2C-8185107.9509%2C5724571.214%2C102100",
+    "crumbs": [
+      "Data Resources",
+      "Montreal Data"
+    ]
+  },
+  {
     "objectID": "other-resources/00-other-resources.html",
     "href": "other-resources/00-other-resources.html",
     "title": "Other Resources",
@@ -387,6 +530,39 @@
     "text": "Resources",
     "crumbs": [
       "Data Resources"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/04-other.html",
+    "href": "spatial-resources/04-other.html",
+    "title": "Other Sources of Data",
+    "section": "",
+    "text": "Google Earth Engine provides a huge catalog of satellite imagery that can be quickly and easily processed using their platform.\nData catalog: https://developers.google.com/earth-engine/datasets/",
+    "crumbs": [
+      "Data Resources",
+      "Other Spatial Resources"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/04-other.html#google-earth-engine-satellite-imagery",
+    "href": "spatial-resources/04-other.html#google-earth-engine-satellite-imagery",
+    "title": "Other Sources of Data",
+    "section": "",
+    "text": "Google Earth Engine provides a huge catalog of satellite imagery that can be quickly and easily processed using their platform.\nData catalog: https://developers.google.com/earth-engine/datasets/",
+    "crumbs": [
+      "Data Resources",
+      "Other Spatial Resources"
+    ]
+  },
+  {
+    "objectID": "spatial-resources/04-other.html#awesome-gee-community-catalog-satellite-imagery",
+    "href": "spatial-resources/04-other.html#awesome-gee-community-catalog-satellite-imagery",
+    "title": "Other Sources of Data",
+    "section": "Awesome GEE Community Catalog: Satellite imagery",
+    "text": "Awesome GEE Community Catalog: Satellite imagery\nMore satellite imagery collected by the open-source community\nData catalog: https://gee-community-catalog.org/about/",
+    "crumbs": [
+      "Data Resources",
+      "Other Spatial Resources"
     ]
   },
   {

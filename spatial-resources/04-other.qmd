@@ -1,4 +1,16 @@
 ---
-title: "Untitled"
+title: "Other Sources of Data"
 editor: visual
 ---
+
+## Google Earth Engine: Satellite imagery 
+
+Google Earth Engine provides a huge catalog of satellite imagery that can be quickly and easily processed using their platform. 
+
+Data catalog: https://developers.google.com/earth-engine/datasets/
+
+## Awesome GEE Community Catalog: Satellite imagery 
+
+More satellite imagery collected by the open-source community 
+
+Data catalog: https://gee-community-catalog.org/about/

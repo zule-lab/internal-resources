@@ -1,4 +1,38 @@
 ---
-title: "Untitled"
+title: "Canada Data Sources"
 editor: visual
 ---
+
+## Statistics Canada
+
+Source: <https://www150.statcan.gc.ca/n1/en/type/data?archived=2&latest_redirect=1>
+
+- 2021 census download files: <https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E>
+
+- 2021 census spatial boundary files: <https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm?year=21>
+
+## Open Government 
+
+Source: <https://search.open.canada.ca/opendata/>
+
+- national road network: <https://open.canada.ca/data/en/dataset/3d282116-e556-400c-9306-ca1a3cada77f>
+
+- etc
+
+## Microsoft Building Layer
+
+A machine learning generated layer of polygons outlining buildings across Canada
+
+- Canada source: <https://github.com/microsoft/CanadianBuildingFootprints>
+
+## Canada Open Urban Forests Hub
+
+A consolidated collection of public tree data across Canada
+
+- Source: <https://www.openurbanforests.cif-ifc.org/>
+
+## Ecosystem Services Observatory System of Canada 
+
+Interactive visualization of ecosystem services across Canada
+
+- Source: <https://esos-c.curbcut.ca/>

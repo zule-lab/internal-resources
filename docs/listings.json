@@ -19,10 +19,10 @@
   {
     "listing": "/spatial-resources/00-spatial-resources.html",
     "items": [
+      "/spatial-resources/03-canada-data.html",
       "/spatial-resources/01-montreal-data.html",
-      "/spatial-resources/02-quebec-data.html",
       "/spatial-resources/04-other.html",
-      "/spatial-resources/03-canada-data.html"
+      "/spatial-resources/02-quebec-data.html"
     ]
   }
 ]
